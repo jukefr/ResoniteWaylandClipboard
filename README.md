@@ -2,6 +2,12 @@
 
 Adds Linux clipboard support to Resonite so you can copy and paste between Resonite and your system clipboard.
 
+[![GitHub release](https://img.shields.io/github/v/release/jukefr/ResoniteLinuxClipboard?style=flat-square&logo=github)](https://github.com/jukefr/ResoniteLinuxClipboard/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/jukefr/ResoniteLinuxClipboard/build-and-release.yml?style=flat-square&logo=githubactions&logoColor=white&label=Build)](https://github.com/jukefr/ResoniteLinuxClipboard/actions/workflows/build-and-release.yml)
+![Platform](https://img.shields.io/badge/Resonite-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+[![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](https://github.com/jukefr/ResoniteLinuxClipboard/blob/main/LICENSE)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 Supports both text and images (PNG). Works on Wayland and X11.
 
 ## Quick start
